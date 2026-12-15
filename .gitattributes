@@ -5,3 +5,4 @@ data/*.csv -text
 *.md text eol=lf
 *.txt text eol=lf
 *.yml text eol=lf
+vendor/light/** -text
